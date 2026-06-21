@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d1117;
+    color: #c9d1d9;
+    font-family: Consolas, monospace;
+    padding: 30px;
+}
+
+.code-container {
+    background: #161b22;
+    width: 700px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.code-line {
+    padding: 4px 0;
+    font-size: 22px;
+}
+
+.tag {
+    color: #7ee787;
+}
+
+.attr {
+    color: #79c0ff;
+}
+
+.value {
+    color: #a5d6ff;
+}
+
+.text {
+    color: #c9d1d9;
+}
